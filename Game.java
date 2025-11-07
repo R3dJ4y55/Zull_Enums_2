@@ -106,6 +106,7 @@ public class Game
             case HELP    -> printHelp();
             case GO      -> goRoom(command);
             case QUIT    -> wantToQuit = quit(command);
+            case LOOK    -> System.out.println("Eyes!");
         }
         return wantToQuit;
     }
